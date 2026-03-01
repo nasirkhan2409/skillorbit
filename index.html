@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillOrbit - The Digital Nexus</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scanline overlay -->
+    <div id="scanlines"></div>
+
+    <!-- 3D Matrix Grid Background -->
+    <canvas id="matrix-grid"></canvas>
+
+    <!-- Custom Magnetic Cursor -->
+    <div id="cursor"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <div class="logo">
+                <div class="hexagon">S</div>
+                <span class="logo-text">SkillOrbit</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="magnet">Explore Skills</a></li>
+                <li><a href="#" class="magnet">Live Exchange</a></li>
+                <li><a href="#" class="magnet">The Lab</a></li>
+                <li><a href="#" class="magnet">Leaderboard</a></li>
+            </ul>
+        </div>
+        <div class="scanner-light"></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h1 class="headline">Human Intelligence, <span class="highlight">Shared.</span></h1>
+        <p class="sub-text typewriter">Trade your coding for their cooking. Your design for their data.<br>No money, just pure skill exchange.</p>
+        
+        <div class="matchmaker-portals">
+            <div class="portal left-portal">
+                <label for="offer-skill">I am a Pro in...</label>
+                <input type="text" id="offer-skill" class="portal-input" placeholder="e.g. React.js" autocomplete="off">
+            </div>
+
+            <div class="central-animation">
+                <!-- Spinning 3D Energy Core -->
+                <div class="energy-core idled">
+                    <div class="core-ring core-ring-1"></div>
+                    <div class="core-ring core-ring-2"></div>
+                    <div class="core-center"></div>
+                </div>
+                <!-- Connection Beam -->
+                <div class="connection-beam"></div>
+            </div>
+
+            <div class="portal right-portal">
+                <label for="want-skill">I want to Master...</label>
+                <input type="text" id="want-skill" class="portal-input" placeholder="e.g. Cooking" autocomplete="off">
+            </div>
+        </div>
+    </header>
+
+    <!-- The Skill-Grid (Bento Layout) -->
+    <section id="skill-grid" class="bento-container">
+        <!-- Cards -->
+        <div class="bento-card large magnet" data-hover-sound>
+            <div class="glitch-overlay"></div>
+            <div class="card-content">
+                <h3>User_404 wants React.js</h3>
+                <p class="offering">Offering: <span class="highlight">Guitar Lessons</span></p>
+            </div>
+        </div>
+        <div class="bento-card medium magnet" data-hover-sound>
+             <div class="glitch-overlay"></div>
+            <div class="card-content">
+                <h3>User_Alpha wants SEO</h3>
+                <p class="offering">Offering: <span class="highlight">Arabic Calligraphy</span></p>
+            </div>
+        </div>
+        <div class="bento-card small magnet" data-hover-sound>
+            <div class="glitch-overlay"></div>
+            <div class="card-content">
+                <h3>NeonNinja wants UI/UX</h3>
+                <p class="offering">Offering: <span class="highlight">Python Scripts</span></p>
+            </div>
+        </div>
+        <div class="bento-card medium magnet" data-hover-sound>
+             <div class="glitch-overlay"></div>
+            <div class="card-content">
+                <h3>CyberChef wants Web3</h3>
+                <p class="offering">Offering: <span class="highlight">Meal Prep Planning</span></p>
+            </div>
+        </div>
+         <div class="bento-card large magnet" data-hover-sound>
+             <div class="glitch-overlay"></div>
+            <div class="card-content">
+                <h3>Data_Ghost wants Video Editing</h3>
+                <p class="offering">Offering: <span class="highlight">Data Analysis</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Roulette Button -->
+    <section id="roulette-section">
+        <button id="roulette-btn" class="magnet" data-click-sound>
+            <div class="btn-content">
+                <span class="btn-text">SPIN THE ORBIT</span>
+                <div class="slot-machine">
+                    <div class="slot-reel">
+                        <span>⌨️</span><span>🎨</span><span>🍳</span><span>🎸</span><span>📈</span><span>📷</span><span>⌨️</span>
+                    </div>
+                </div>
+            </div>
+            <div class="neon-glow"></div>
+        </button>
+        <div id="roulette-result"></div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats-container">
+        <div class="stat-box floating">
+            <h2 class="counter" data-target="12400">0</h2>
+            <p>Total Swaps</p>
+        </div>
+        <div class="stat-box floating" style="animation-delay: 0.2s">
+            <h2 class="counter" data-target="450" data-suffix="+">0</h2>
+            <p>Skills Online</p>
+        </div>
+        <div class="stat-box floating" style="animation-delay: 0.4s">
+            <h2 class="counter" data-target="99" data-suffix="%">0</h2>
+            <p>Success Rate</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="terminal-footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#" class="magnet">Protocols</a>
+                <a href="#" class="magnet">Privacy</a>
+                <a href="#" class="magnet">API</a>
+                <a href="#" class="magnet">Neural Network</a>
+            </div>
+            <div class="footer-bottom">
+                <p class="terminal-text">> SkillOrbit v2.0 // Secured Connection Established.<span class="cursor-blink">_</span></p>
+                <div class="socials">
+                    <a href="#" class="social-icon magnet" title="Twitter/X">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </a>
+                    <a href="#" class="social-icon magnet" title="GitHub">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="css-i6dzq1"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                    <a href="#" class="social-icon magnet" title="Discord">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" class="css-i6dzq1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Audio API Generation Script -->
+    <script src="script.js"></script>
+</body>
+</html>
